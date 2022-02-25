@@ -1,5 +1,6 @@
-#### 1.1. Updates (25 Feb 2022)
+### 25 Feb 2022
 
+#### updates
 Previously, I would like to solve for CR diffusion when CRs enter from the ISM into a molecular cloud. Using scipy.integrate.odeint, I solved the ODE <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dt}=\frac{1}{r^2}\frac{d}{dr}(\frac{D_0}{(1+\frac{r}{r_c})^2}r^2\frac{dn}{dr})}#gh-dark-mode-only">. <br>
 The boundary is set to be 0.0001 to 20 pc. At r = 0.0001 pc, n = 10^-9 and dn/dr = 10^-8.  <br>
 However, the steady-state solution I obtained is not smooth.    
@@ -25,14 +26,14 @@ The result is even more disastrous... The CR number density even drops below the
 4. Cartesean coordinate 
 I am not sure how to do it... Should I substitute all the r with sqrt(x^2 + y^2)? If this is the case, I will have dx and dy in my ode but neither odeint nor solve_ivp can deal with multivariable. Or should I simply throw away the term 1/r^2 and r^2 in the ode? 
 
-##### 1.1.1. Questions 
+#### Questions 
 1. I found that if I change the boundary from [0.0001, 20] pc to [1, 20] pc, while keeping the same BCs (ie. at boundary, n=10^-9 cm^-3 and dn/dr=10^-9 cm^-4), the curve becomes smooth. The values of the solved CR density, n, will be larger as I increase the lower boundary. This led me to wonder if the spikes in the above curves are caused by the small values... 
 
 2. What is the shape I should expect from the diffusion curve? I am trying to simulate the diffusion of CR particles as it enter a MC from the ISM. So I think I should expect the CR number density to decrease as it goes into the MC (ie. a decreasing curve as r increases). But the current shape of the curve shows an increasing number density... Adding a minus sign to the equation cannot solve this as the minus sign will be taken out as a constant, resulting in the same curve as without. 
 
 3. How do I know the solution is correct? Even if the shape of the curve looks right, the values of n might still be off. Is there any way I can check the solution? Perhaps using another solver to cross check? Or comparing with real data?
 
-#### 1.2. To be continued: 
+#### To be continued: 
 
 1. Trying the boundary condition as Ddn/dr = j(E) flux through the boundary 
 2. When I have a diffusion curve that looks right, I will add the energy dependency to the D to scale the curve. 
