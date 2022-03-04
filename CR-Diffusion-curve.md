@@ -1,3 +1,39 @@
+### 4 March 2022 
+
+#### 1. Updates
+
+This week, I have worked on the 1 dimensional diffusion equation with a constant diffusion coefficient <br>
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dt}=\frac{d}{ds}(D_0\frac{dn}{ds})}#gh-dark-mode-only">, <br>
+where s is the location into the cloud.  <br>
+
+The initial CR number density n0 is 10^-9 particle cm^-3, which is the CR number density in the ISM. 
+The initial dn/ds is taken to be J/D, where J is the flux of 1 GeV CR proton from Padovani 2009. The value of J is 10^-9 particle cm^-2 s^-1 sr^-1 eV^-1 from Padovani. This is the flux of CR proton coming from sources in the ISM, which there are 10^-9 CR protons going through a unit area in unit time in a certain direction per energy. The value I used in my code is J = 10^-9*10^9 cm^-2 s^-2 sr^-1, which I multiplied the value by 1GeV to get rid of the eV^-1 in J. The boundary condition of dn/ds will then be ~10^28, which is >> than n0 = 10^-9. I don't think this is right. Moreover, the value of J is also per solid angle as well, which means direction. But I am dealing with a 1D diffusion, which means CRs will enter the cloud only in one dimension. I don't know how to express J in only one direction. 
+
+Nonetheless, I solved the ode with the the above mentioned BC. The shape is same as expected: a linearly increasing CR density with position in the cloud. The slope of the line is also the same with D/J, which passes the "sanity check". But the values of n are concerning... This is due to the extremely large BC used. 
+
+![Screen Shot 2022-03-04 at 3 14 39 PM](https://user-images.githubusercontent.com/99752242/156716931-3820e050-d985-48cd-9029-e4b54ba0351c.png)
+
+I have also added energy dependence (energy of CR proton) to the constant diffusion coefficient. The diffusion coefficient then becomes <img src="https://render.githubusercontent.com/render/math?math={\color{white}D_0\frac{r_g(E,B)}{r_0(E=1GeV, B=5uG)}}#gh-dark-mode-only"> <br>
+The energy dependent part is a constant so it will not change the form of the diffusion curve. It will only scale the curve up and down.
+
+I have tried 3 cases with a fixed B field strength at 5um, they are E = 0.1, 1 and 10GeV. 
+For E = 1GeV, the energy dependence part = 1 so there is no change in the plot.
+
+![Screen Shot 2022-03-04 at 3 36 47 PM](https://user-images.githubusercontent.com/99752242/156719912-78fedb67-2304-40af-8536-828c5a18837e.png) <br>
+
+For E = 0.1GeV, the values of n increases by one order. This is because the diffusion coefficient is smaller so the CR protons are diffusing slower, worsening the traffic jam and accumulate more protons in the cloud. 
+
+![Screen Shot 2022-03-04 at 3 36 12 PM](https://user-images.githubusercontent.com/99752242/156719816-da1c24b5-84dc-4785-a15b-9f5184571eee.png) <br>
+
+For E = 10GeV, the values of n are smaller than the case without energy dependence. This is due to a larger diffusion coefficient hence particles are diffusing faster. There is less accumulation of CR in the cloud.
+
+![Screen Shot 2022-03-04 at 3 35 32 PM](https://user-images.githubusercontent.com/99752242/156719740-2bd8fd15-ce3c-449a-b29d-bf1ca877d7b3.png) <br>
+
+#### 2. Questions 
+1. What form of diffusion coefficient should I use for 1D diffusion. I think the expression <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{D_0}{(1+\frac{r}{r_c})^2}}#gh-dark-mode-only"> is not applicable anymore because this expression means the diffusion coefficient will decrease radially, ie. particles diffuse slower as the radial distance increases. 
+
+2. In the previous meeting, you mentioned there are 2 possible forms of the diffusion curve: an increasing curve when the CR velocity is slower than the diffusion velocity, and a decreasing curve when the CR velocity is larger than the diffusion velocity. I wonder if it is physical to obtain a decreasing diffusion curve which CR density decreases. CRs stream in almost the speed of light so it is impossible for the diffusion velocity to be higher than the speed of. light. Even if the streaming velocity is not as high as the speed of light, it is also hard to imagine a case where diffusion happens faster than CR's original speed. 
+
 ### 25 Feb 2022
 
 #### 1. Updates
