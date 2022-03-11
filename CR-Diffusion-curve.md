@@ -1,3 +1,20 @@
+### 11 March 2022
+
+#### 1. Updates
+
+This week, I have done 3 things. <br>
+1. I fixed the value of <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{d}{ds}(\frac{dn}{dE}) = \frac{J}{D}}#gh-dark-mode-only">.
+2. I computed the differential CR number density at the boundary, <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE}}#gh-dark-mode-only">.
+3. I changed the form of the diffusion coefficient to account for the turbulent system in the cloud. <br>
+The new diffusion coefficient is   
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}D(E,s) = D_0[\frac{r_g(E, <|B|s>)}{r_{g,ref}}]^{\delta}}#gh-dark-mode-only">, <br>
+where where <img src="https://render.githubusercontent.com/render/math?math={\color{white}<|B|s> = |B(s)|}#gh-dark-mode-only"> , which is the characteristic mean strength of B field at some position s, and <img src="https://render.githubusercontent.com/render/math?math={\color{white}\delta = \frac{1}{2}}#gh-dark-mode-only"> to account for the cloud turbulence system in the cloud. <br>
+
+Here, I assume B = 5 uG, is a constant which does not change with temperature. <br>
+
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}D(E,s) = D_0[\frac{r_g(E, B)}{r_{g,ref}}]^{\frac{1}{2}}}#gh-dark-mode-only"> <br>
+where <img src="https://render.githubusercontent.com/render/math?math={\color{white}r_g = \frac{\sqrt{2Em}}{qB}}#gh-dark-mode-only">.
+
 ### 4 March 2022 
 
 #### 1. Updates
