@@ -27,7 +27,7 @@ The resulting diffusion I obtain is as follow.<br>
 ![Screen Shot 2022-03-11 at 2 15 29 PM](https://user-images.githubusercontent.com/99752242/157812932-2e57c58c-0fec-4f3c-8771-bc055d27e55f.png) <br>
 Sanity check: slope of the straight line equals to J/D. 
 
-#### Questions
+#### 2. Questions
 1. For boundary conditions, I have used the differential number density ay 1 GeV and differential flux at 1GeV. However, the CRs entering the cloud should have different energies. How physical it is for me to just take the value at 1GeV as my BC? Should I include the spectrum of CR instead? 
 
 2. The molecular cloud I am simulating is a toy cloud. In reality, which type of molecular cloud are we interested in? What is the scale or the stage the cloud? As we want to model the gamma ray emission of CR from molecular cloud and then compare it with the data from Fermi-LAT, I think the cloud I model should depend on the cloud which we are getting Fermi data from?
