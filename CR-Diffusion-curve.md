@@ -3,17 +3,34 @@
 #### 1. Updates
 
 This week, I have done 3 things. <br>
-1. I fixed the value of <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{d}{ds}(\frac{dn}{dE}) = \frac{J}{D}}#gh-dark-mode-only">.
-2. I computed the differential CR number density at the boundary, <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE}}#gh-dark-mode-only">.
-3. I changed the form of the diffusion coefficient to account for the turbulent system in the cloud. <br>
+1. I changed the form of the diffusion coefficient to account for the turbulent system in the cloud. <br>
 The new diffusion coefficient is   
 <img src="https://render.githubusercontent.com/render/math?math={\color{white}D(E,s) = D_0[\frac{r_g(E, <|B|s>)}{r_{g,ref}}]^{\delta}}#gh-dark-mode-only">, <br>
 where where <img src="https://render.githubusercontent.com/render/math?math={\color{white}<|B|s> = |B(s)|}#gh-dark-mode-only"> , which is the characteristic mean strength of B field at some position s, and <img src="https://render.githubusercontent.com/render/math?math={\color{white}\delta = \frac{1}{2}}#gh-dark-mode-only"> to account for the cloud turbulence system in the cloud. <br>
+Here, I assume B = 5 uG, is a constant which does not change with position. So the diffusion coefficient can be written as<br>
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}D(E,s) = D_0[\frac{r_g(E, B)}{r_{g,ref}}]^{\frac{1}{2}}}#gh-dark-mode-only">, where <img src="https://render.githubusercontent.com/render/math?math={\color{white}r_g = \frac{\sqrt{2Em}}{qB}}#gh-dark-mode-only">.
 
-Here, I assume B = 5 uG, is a constant which does not change with temperature. <br>
+2. I computed the differential CR number density at 1GeV at the boundary <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE}}#gh-dark-mode-only">. <br>
+This is calculated by considering the the energy density at the boundary, which is 1.4 eV cm^-3, by using the equation <br>
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}1.4 = \int^{E_max}_{E_min}N_0(\frac{E}{E_{ref}})EdE}#gh-dark-mode-only">, <br>
+where E_max = 1 PeV, E_min = 1 GeV to account for only high energy CRs and E_ref is set at 1 GeV.
+The N_0 is the differential CR number density at 1GeV. In this equation, it is the differential CR number density at 1GeV at the boundary. <br>
+Solving for N_0, I found that <br>
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE} = N_0 = 1.87\times 10^{-19} cm^{-3} eV^{-1}}#gh-dark-mode-only">. <br>
 
-<img src="https://render.githubusercontent.com/render/math?math={\color{white}D(E,s) = D_0[\frac{r_g(E, B)}{r_{g,ref}}]^{\frac{1}{2}}}#gh-dark-mode-only"> <br>
-where <img src="https://render.githubusercontent.com/render/math?math={\color{white}r_g = \frac{\sqrt{2Em}}{qB}}#gh-dark-mode-only">.
+3. I fixed the value of <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{d}{ds}(\frac{dn}{dE}) = \frac{J}{D}}#gh-dark-mode-only">.
+The amended value is <br>
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{d}{ds}(\frac{dn}{dE}) = 5 \times 10^{-20} cm^{-3} pc^{-1} eV^{-1}}#gh-dark-mode-only">, <br>
+which is the change of CR number density with respect to location in pc.
+
+The resulting diffusion I obtain is as follow.<br>
+![Screen Shot 2022-03-11 at 2 15 29 PM](https://user-images.githubusercontent.com/99752242/157812932-2e57c58c-0fec-4f3c-8771-bc055d27e55f.png) <br>
+Sanity check: slope of the straight line equals to J/D. 
+
+#### Questions
+1. For boundary conditions, I have used the differential number density ay 1 GeV and differential flux at 1GeV. However, the CRs entering the cloud should have different energies. How physical it is for me to just take the value at 1GeV as my BC? Should I include the spectrum of CR instead? 
+
+2. The molecular cloud I am simulating is a toy cloud. In reality, which type of molecular cloud are we interested in? What is the scale or the stage the cloud? As we want to model the gamma ray emission of CR from molecular cloud and then compare it with the data from Fermi-LAT, I think the cloud I model should depend on the cloud which we are getting Fermi data from?
 
 ### 4 March 2022 
 
