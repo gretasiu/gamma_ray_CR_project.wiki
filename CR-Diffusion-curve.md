@@ -1,3 +1,35 @@
+### 18 March 2022
+
+#### 1. Updates
+1. I have set up an arbitrary magnetic field profile by assuming it follows a power law. <br>
+I set the B field strength in the boundary to be 5 uG and that in the densest part of the cloud to be 15 uG (Crutcher 1999). Then I found the corresponding spectral index to be 0.09. <br>
+![Screen Shot 2022-03-18 at 2 38 27 PM](https://user-images.githubusercontent.com/99752242/158950081-4713e757-a8de-4ee4-8953-4272e048db78.png) <br>
+
+I then tried to added this to the diffusion equation. Since the B field is position-dependent hence the gyro-radius and the diffusion coefficient, I rewrote and solved the new ODE. <br>
+
+The boundary condition I used was the same as last time. For <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{d}{ds}(\frac{dn}{dE}) = \frac{J}{D}}#gh-dark-mode-only">., The value of the gyro-radius I used in the D was taken to be the gyro-radius at the boundary, that is when B = 5 uG as defined in my profile. <br>
+
+However, the resulting diffusion curve was not satisfactory. I hope it will be better once I include a more physical B field profile.  
+![Screen Shot 2022-03-18 at 2 52 42 PM](https://user-images.githubusercontent.com/99752242/158951741-0780d07c-56fe-42fa-820e-588c5d9c2604.png)
+
+2. I have written up a python script to extract information on any clouds from the MD catalog. 
+
+3. I am still working on the extraction of data of the CR flux from Padovani. The data extracted is somehow not right. I am still fixing it.  
+
+#### 2. Questions 
+1. The magnetic field profile I set up was very arbitrary. How can I obtain magnetic field information for the type of molecular cloud I am working on? In your paper, you mentioned that the B field profile is the position-dependent characteristic B field strength. How do I obtain the characteristic magnetic field profile?
+
+2. I would like to get a more physical picture on what I am simulating. <br>
+
+I am simulating the diffusion of CRs in a molecular cloud as CRs enter the cloud from the ISM. I think the cloud I am simulating looks something like the figure in your paper. So CR would be going from zone 1, the ISM and enter the MD in zone 2 and eventually travels to zone 3. So the boundary I now have in my ODE is the boundary between zone 1 and zone 2. <br>
+
+What I have in mind is that: CRs are travelling in the Alfven velocity in the ISM (zone 1). As they enter the more diffuse part of the cloud, they undergo diffusion. So CRs are travelling slower in zone 2 than in zone 3. However, in the caption of the figure, it says that CRs becomes decreasingly diffusive in zone 2. It seems to be opposite to what I have in mind. So I am not very sure if I have the correct physical picture in mind. <br>
+
+![Screen Shot 2022-03-18 at 3 26 29 PM](https://user-images.githubusercontent.com/99752242/158955863-c86fd6cd-7c73-42d4-b2c3-170143fdc544.png)
+
+3. A question on CR streaming instability. Is it correct to say the following?: CRs are travelling in the speed of light microscopically in the ISM, diffuse part of the MD and dense part of the MD. But macroscopically, CR are travelling in the Alfven velocity in the ISM, diffusion velocity in the diffuse part of the cloud. 
+I ask this questions because if CRs are travelling in the speed of light in the densest part of the cloud while in the ISM, they are travelling in the slower Alfven velocity, then aren't CRs gaining energy inside the cloud? So I wonder if it is due to the microscopic and macroscopic velocity. 
+
 ### 11 March 2022
 
 #### 1. Updates
