@@ -14,7 +14,7 @@ However, the resulting diffusion curve was not satisfactory. I hope it will be b
 
 2. I have written up a python script to extract information on any clouds from the MD catalog. 
 
-3. I am still working on the extraction of data of the CR flux from Padovani. The data extracted is somehow not right. I am still fixing it.  
+3. I have extracted data from the flux spectrum from Padovani 2009 and interpolated the data.   
 
 #### 2. Questions 
 1. The magnetic field profile I set up was very arbitrary. How can I obtain magnetic field information for the type of molecular cloud I am working on? In your paper, you mentioned that the B field profile is the position-dependent characteristic B field strength. How do I obtain the characteristic magnetic field profile?
