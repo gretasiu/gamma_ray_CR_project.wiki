@@ -44,7 +44,7 @@ Here, I assume B = 5 uG, is a constant which does not change with position. So t
 
 2. I computed the differential CR number density at 1GeV at the boundary <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE}}#gh-dark-mode-only">. <br>
 This is calculated by considering the the energy density at the boundary, which is 1.4 eV cm^-3, by using the equation <br>
-<img src="https://render.githubusercontent.com/render/math?math={\color{white}1.4 = \int^{E_max}_{E_min}N_0(\frac{E}{E_{ref}})^(-2.1)EdE}#gh-dark-mode-only">, <br>
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}1.4 = \int^{E_max}_{E_min}N_0(\frac{E}{E_{ref}})^{-2.1}EdE}#gh-dark-mode-only">, <br>
 where E_max = 1 PeV, E_min = 1 GeV to account for only high energy CRs and E_ref is set at 1 GeV.
 The N_0 is the differential CR number density at 1GeV. In this equation, it is the differential CR number density at 1GeV at the boundary. <br>
 Solving for N_0, I found that <br>
