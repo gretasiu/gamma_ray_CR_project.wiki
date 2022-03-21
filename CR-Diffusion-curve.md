@@ -43,8 +43,8 @@ Here, I assume B = 5 uG, is a constant which does not change with position. So t
 <img src="https://render.githubusercontent.com/render/math?math={\color{white}D(E,s) = D_0[\frac{r_g(E, B)}{r_{g,ref}}]^{\frac{1}{2}}}#gh-dark-mode-only">, where <img src="https://render.githubusercontent.com/render/math?math={\color{white}r_g = \frac{\sqrt{2Em}}{qB}}#gh-dark-mode-only">.
 
 2. I computed the differential CR number density at 1GeV at the boundary <img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE}}#gh-dark-mode-only">. <br>
-<img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE} = N_0(\frac{E}{E_ref})^{-2.1}}#gh-dark-mode-only">
-Energy density = <img src="https://render.githubusercontent.com/render/math?math={\color{white}\int^{E_max}_{E_min}\frac{dn}{dE}EdE}#gh-dark-mode-only">
+<img src="https://render.githubusercontent.com/render/math?math={\color{white}\frac{dn}{dE} = N_0(\frac{E}{E_ref})^{-2.1}}#gh-dark-mode-only"> <br>
+Energy density = <img src="https://render.githubusercontent.com/render/math?math={\color{white}\int^{E_max}_{E_min}\frac{dn}{dE}EdE}#gh-dark-mode-only"> <br>
 This is calculated by considering the the energy density at the boundary, which is 1.4 eV cm^-3, by using the equation <br>
 <img src="https://render.githubusercontent.com/render/math?math={\color{white}1.4 = \int^{E_max}_{E_min}N_0(\frac{E}{E_{ref}})^{-2.1}EdE}#gh-dark-mode-only">, <br>
 where E_max = 1 PeV, E_min = 1 GeV to account for only high energy CRs and E_ref is set at 1 GeV.
