@@ -15,6 +15,7 @@ I am still thinking how to construct a useful magnetic field profile. These are 
 
 1. From Crutcher's plot on magnetic field strength vs column density, I know that magnetic field strength changes with density of the cloud. So I first need to construct a density profile of the cloud. Since we are interested in the diffuse region of the cloud (zone 2), I should then only consider the density of this region. I am thinking how to construct a reasonable density profile for the diffuse region. Later, I will apply this model to a filamentary cloud, I am also thinking to take into account the density of filamentary cloud when constructing my density profile. <br>
 When I have the density profile of the cloud, then I can just take the value of the B field strength from Crutcher's plot. 
+![Screen Shot 2022-03-24 at 1 01 05 PM](https://user-images.githubusercontent.com/99752242/159845699-e5ce2471-dc9a-4e44-8f25-91b4f20dcdbe.png)
 
 2. Should I take into account how the B field line changes inside a cloud? When B field line enters the cloud, due to the increase in density, the field lines will have a hourglass shape, pitched in the middle of the cloud. Should I also think about this when I construct my B field profile? Or is it sufficient to just take the data from Crutcher's plot?
 
