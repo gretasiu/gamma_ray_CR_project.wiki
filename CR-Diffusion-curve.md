@@ -1,3 +1,24 @@
+### 24 March 2022
+
+#### 1. Updates
+1. I tried to find out what happened to the diffusion curve when I added the magnetic field profile. <br>
+The first thing I noticed was that the solution did not converge when I increased or decreased the step size. The solution itself is not reliable and it is most probably caused by computational error and I suspect it is because the B field was changing too rapidly. I then tired to construct a slower-changing B field, which I just assumed B field strength increases linearly in position. The solution is much better and it converges. This shows that the spikes and drops in previously solution was indeed due to the fact that the solver was not able to capture the rapidly changing B field. <br>
+
+![Screen Shot 2022-03-24 at 12 06 35 PM](https://user-images.githubusercontent.com/99752242/159840236-ef8745d6-6d30-43cf-bce9-c92411a48030.png) <br>
+
+![Screen Shot 2022-03-24 at 12 06 57 PM](https://user-images.githubusercontent.com/99752242/159840300-5e68bbde-f40f-49e5-91fd-2964cf537b6b.png) <br>
+
+![Screen Shot 2022-03-24 at 12 07 17 PM](https://user-images.githubusercontent.com/99752242/159840332-91d93ed4-ee57-4f22-b57e-bfd21b5a9ed2.png) <br>
+
+#### 2. Discussion/Questions
+I am still thinking how to construct a useful magnetic field profile. These are the thoughts and questions I have when thinking about it. <br>
+
+1. From Crutcher's plot on magnetic field strength vs column density, I know that magnetic field strength changes with density of the cloud. So I first need to construct a density profile of the cloud. Since we are interested in the diffuse region of the cloud (zone 2), I should then only consider the density of this region. I am thinking how to construct a reasonable density profile for the diffuse region. Later, I will apply this model to a filamentary cloud, I am also thinking to take into account the density of filamentary cloud when constructing my density profile. <br>
+When I have the density profile of the cloud, then I can just take the value of the B field strength from Crutcher's plot. 
+
+2. Should I take into account how the B field line changes inside a cloud? When B field line enters the cloud, due to the increase in density, the field lines will have a hourglass shape, pitched in the middle of the cloud. Should I also think about this when I construct my B field profile? Or is it sufficient to just take the data from Crutcher's plot?
+
+
 ### 18 March 2022
 
 #### 1. Updates
