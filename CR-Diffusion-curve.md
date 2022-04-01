@@ -30,7 +30,7 @@ Combining the two parts, the diffusion of CR in IC5146 ID 1 is as follows. It lo
 ![Screen Shot 2022-04-01 at 4 00 53 PM](https://user-images.githubusercontent.com/99752242/161221241-93f585ef-ec80-417c-b6db-18715001761e.png) <br>
 
 Here I show only the diffusion in the density-dependent B field region and I increased the length of the cloud so the centre is at 30pc so to see the power-law effect. This is only for demonstration.<br>
-![Screen Shot 2022-04-01 at 4 04 36 PM](https://user-images.githubusercontent.com/99752242/161221836-4af2f873-7db5-4e19-9b42-120ec6c8a0b6.png) <br>
+![Screen Shot 2022-04-01 at 4 08 37 PM](https://user-images.githubusercontent.com/99752242/161222522-7652bd57-d255-44f3-bd2d-cccca413927b.png)<br>
 
 
 ### 24 March 2022
