@@ -1,3 +1,38 @@
+### 1 April 2022
+
+#### 1. Updates
+
+This week, I have dealt with adding magnetic field to the cloud. <br>
+
+I first determined the density of the filamentary cloud. According to Arzoumanian 2011, in the nebula IC5146, there are 27 filamentary structure following a cylindrical density profile. <br>
+![Screen Shot 2022-04-01 at 3 39 00 PM](https://user-images.githubusercontent.com/99752242/161217712-dccc169d-4c7b-419d-944f-617cf162afb0.png) <br>
+s is the radial position in the cloud with 0 being the centre, n_c is the density at the centre of the filament, R_flat is the characteristic length scale of the flat innermost portion of the profile, the index p describe how fast the density drops from the centre. 
+
+I took data from filamentary structure ID 1 to do the modelling. <br>
+![Screen Shot 2022-04-01 at 3 43 38 PM](https://user-images.githubusercontent.com/99752242/161218399-50fba88a-400e-4121-a097-735128ac64a4.png) <br>
+
+The density profile is shown below. Note that this profile starts from the edge of the cloud, not the centre. I kept 0 as the edge of the cloud as I thought it would be easier to compare the result from my previous ones.<br>
+![Screen Shot 2022-04-01 at 3 44 25 PM](https://user-images.githubusercontent.com/99752242/161218513-461263b1-8b20-4084-a636-7401a101df76.png) <br>
+
+I then modelled the magnetic field of the cloud according to Crutcher's plot. <br>
+![Screen Shot 2022-04-01 at 3 47 11 PM](https://user-images.githubusercontent.com/99752242/161218930-0e699f84-fd24-4f62-9abf-0df84d3743e9.png) <br>
+
+From the plot, the magnetic field strength is constant when density is lower than 300 cm^-3. When density is higher than 300 cm^-3, the magnetic field strength follows a power law. For the filamentary structure ID 1, the density of cloud from 0 pc to 9.6001 pc falls below 300 cm^-1 so the magnetic field strength is constant at 9.955 uG. From 9.6001 pc to 10 pc (where I set to be the centre of the cloud), the magnetic field strength follows a power law. <br> So I broke the magnetic field up into 2 parts, which is also done in Wang 2020.<br>
+![Screen Shot 2022-04-01 at 3 56 42 PM](https://user-images.githubusercontent.com/99752242/161220553-8ec35538-b8fd-4282-a3cf-e8caecd105a0.png) <br>
+B_0 is 9.995 uG, n_0 is 300 am^-1 and alpha is found to be ~2/3 using data from Crutcher. 
+
+The magnetic field profile is as follows.<br>
+![Screen Shot 2022-04-01 at 3 55 41 PM](https://user-images.githubusercontent.com/99752242/161220404-490e1e74-2c2a-4ef3-a7a1-a95fce468330.png) <br>
+
+I then solve the ODE in 2 parts, one in the constant B field region and the other in density-dependent B field region (and hence portion dependent). <br>
+
+Combining the two parts, the diffusion of CR in IC5146 ID 1 is as follows. It looks like a straight line but in fact the end is slightly curved. <br>
+![Screen Shot 2022-04-01 at 4 00 53 PM](https://user-images.githubusercontent.com/99752242/161221241-93f585ef-ec80-417c-b6db-18715001761e.png) <br>
+
+Here I show only the diffusion in the density-dependent B field region and I increased the length of the cloud so the centre is at 30pc so to see the power-law effect. This is only for demonstration.<br>
+![Screen Shot 2022-04-01 at 4 04 36 PM](https://user-images.githubusercontent.com/99752242/161221836-4af2f873-7db5-4e19-9b42-120ec6c8a0b6.png) <br>
+
+
 ### 24 March 2022
 
 #### 1. Updates
