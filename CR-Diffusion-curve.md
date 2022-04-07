@@ -1,6 +1,38 @@
 ### 7 April 2022
 
 #### 1. Updates
+This week, I have fixed some wrong calculations from last week. Unfortunately, I am still fixing the diffusion of the CR from both sides of the cloud so I didn't get to start the following steps ie. CR density spectrum and gamma-ray emissivity. <br>
+
+First, I have change the expression of the density profile. I used (s-l) instead of s. l is the centre of the cloud which I set to be 2pc. Then I rewrote the ODE. Now the density profile is consistent with the ODE. I have also generated the results from the new ODE. 
+
+Second, before producing the CR spectrum, I have to consider the diffusion of CR from both sides of the cloud. <br>
+
+In my previous calculation, I have set the left edge of the cloud to be 0 pc, centre to be 10 pc and the right edge of the cloud to the 20 pc. However, I have only simulated the diffusion of CR from the left edge to the centre of the cloud. I completely ignored that CR will also diffuse all the way to the right-edge of the cloud. <br>
+
+Therefore, I have changed 2 things from the previous calculation. <br>
+1. The size of my cloud has decreased from 20 pc to 4 pc. Now, the left edge, centre and right edge are 0, 2 and 4 pc respectively. 
+2. I have model the diffusion of CRs throughout the whole cloud from 0 to 4 pc, instead of just stopping at the centre like last time. To do so, I have again broken up the cloud into 3 regions, the first from 0 to 1.75 pc, the second from 1.75 to 2.25 pc and the third from 2.23 pc to 4 pc. The first and the third are the constant B field region, and the second is the changing B field region. I then combined all 3 regions to plot the diffusion of CR from the left through out the whole MC. I have attached the density profile, magnetic field profile and diffusion in different regions and combined below. <br>
+
+I think there is something wrong with the region 2-2.25pc -- There is a dip from the middle. I still have not figured out why... <br>
+
+Nevertheless, I have used this result to proceed. I then consider the diffusion of CR from the right side of the cloud. Since I took the cloud to be symmetric about the centre, the diffusion from the right side should be the same as that from the left side, except reflected about the centre. I then add up the number density of CR from the right and from the left at every position s in the cloud and plotted the diffusion of CR in the cloud contribution from diffusion from the left and the right. The result is, however, strange. I believe it is caused by the dip in 2-2.25 pc. Again, I still have not fixed this part. 
+
+![Screen Shot 2022-04-07 at 1 46 11 PM](https://user-images.githubusercontent.com/99752242/162128823-b6d87c5a-6a3e-4abd-8d11-b986eae6c6e1.png)
+
+![Screen Shot 2022-04-07 at 1 46 22 PM](https://user-images.githubusercontent.com/99752242/162128850-605c67ae-6d28-4483-aa7c-d0ffd8b5b6e6.png)
+
+![Screen Shot 2022-04-07 at 1 52 11 PM](https://user-images.githubusercontent.com/99752242/162129524-d827cedf-493e-4be7-87be-fa1735de0a30.png)
+
+![Screen Shot 2022-04-07 at 1 52 28 PM](https://user-images.githubusercontent.com/99752242/162129565-233039e4-4915-41c3-ae67-c4161d6432c8.png)
+
+![Screen Shot 2022-04-07 at 1 52 50 PM](https://user-images.githubusercontent.com/99752242/162129613-4b454475-ea4b-4c6e-96ef-70e1845f6b16.png)
+
+![Screen Shot 2022-04-07 at 1 53 07 PM](https://user-images.githubusercontent.com/99752242/162129650-1372be90-6b74-46a6-8313-046d6c225cf6.png)
+
+![Screen Shot 2022-04-07 at 2 02 00 PM](https://user-images.githubusercontent.com/99752242/162130719-3fad1d16-adb2-48e9-924d-08716e071905.png)
+
+![Screen Shot 2022-04-07 at 2 05 49 PM](https://user-images.githubusercontent.com/99752242/162131224-42c6fe02-1538-4f05-ab6a-356e43edb3c4.png)
+
 
 #### 2. Questions
 
