@@ -25,7 +25,7 @@ Nevertheless, I have used this result to proceed. I then consider the diffusion 
 
 ![Screen Shot 2022-04-07 at 1 52 28 PM](https://user-images.githubusercontent.com/99752242/162129565-233039e4-4915-41c3-ae67-c4161d6432c8.png)
 
-![Screen Shot 2022-04-07 at 1 52 50 PM](https://user-images.githubusercontent.com/99752242/162129613-4b454475-ea4b-4c6e-96ef-70e1845f6b16.png)
+![Screen Shot 2022-04-07 at 2 51 57 PM](https://user-images.githubusercontent.com/99752242/162137754-f9071968-5077-4831-8457-ca096c0c5a52.png)
 
 ![Screen Shot 2022-04-07 at 1 53 07 PM](https://user-images.githubusercontent.com/99752242/162129650-1372be90-6b74-46a6-8313-046d6c225cf6.png)
 
