@@ -33,8 +33,8 @@ Nevertheless, I have used this result to proceed. I then consider the diffusion 
 
 ![Screen Shot 2022-04-07 at 2 05 49 PM](https://user-images.githubusercontent.com/99752242/162131224-42c6fe02-1538-4f05-ab6a-356e43edb3c4.png)
 
+![Screen Shot 2022-04-07 at 2 48 12 PM](https://user-images.githubusercontent.com/99752242/162137190-50910b3f-9cd9-4526-bfde-532a27c09495.png)
 
-#### 2. Questions
 
 ### 1 April 2022
 
