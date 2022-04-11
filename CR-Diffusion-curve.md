@@ -27,7 +27,6 @@ When I do superposition, the result is completely different from above. This is 
 ![Screen Shot 2022-04-12 at 3 25 20 AM](https://user-images.githubusercontent.com/99752242/162814650-e8ea1f70-2b45-473e-86c2-9c1892057529.png) <br>
 
 The bigger problem is which solution to trust. I have looked at the data points of each result, the second method is just slightly off from the first more and more as s increases. This small difference I believe is what made the big difference in the final result after superposition. <br>
-![Screen Shot 2022-04-12 at 3 25 01 AM](https://user-images.githubusercontent.com/99752242/162814593-d699b77d-575a-493a-be0e-d6acf8f037fe.png)
 
 ### 7 April 2022
 
