@@ -1,3 +1,34 @@
+### 12 April 2022
+
+#### 1. Updates
+First, I realised the tiny drop in the diffusion in the decreasing B field region is in fact numerical. The solver I use solve the ODE in their designed step size and use interpolation to find the solution for the s values I input. I then enforce a maximum step size for the solver and the problem is solved. I have tried solving with a few different clouds and the solution is smooth and there is no strange dips.<br>
+
+Second, to tackle the indifferentiable part in the total number density plot from last week, I tried 2 methods. <br>
+1. The first being solving the ODE continuously instead of breaking it up into 3 parts.<br>
+I did not implement numerical differentiation. I still stick with doing the differentiation by hand because I do not know how to numerical do the algebra to find d^2n/ds^2. But I did define a function that has different form in different position. This function will be solved by the solver odeint.  <br>
+
+The solution of diffusion of CR from the right is shown below. I also zoom into the part which B field strength is changing. 
+![Screen Shot 2022-04-12 at 2 53 11 AM](https://user-images.githubusercontent.com/99752242/162809497-ee73c243-58e4-44b5-a715-c99cc11d0392.png) 
+
+The superposition of the diffusion from the left and the right is shown here. <br>
+![Screen Shot 2022-04-12 at 3 05 14 AM](https://user-images.githubusercontent.com/99752242/162811555-85103d73-3980-4e25-a394-e6f0b8172eac.png) <br>
+
+However, when I add the two solution together, it is not what I have expected... Indeed the curve is now smooth and there is a bump in the core where B field is the strongest. BUT the edges have higher number density than the centre and the number density in the constant B field region changes fast and it decreases. I expected the number density in the constant B field region to be constant as the B field is constant and definitely not decreasing. I also expected the number density in the core will be the global maximum, not a local maximum. <br>
+
+The only way I can think of to interpret this result is that CRs diffuse very fast to the other edge of the cloud so there isn't so much accumulation inside the cloud and the two sides of the cloud holds the most number of CRs. <br>
+
+2. Breaking the ODE into 3 parts, solve them separately and combine them <br>
+This was what I had done last time but this time I have imposed maximum step size to the solver so the result is better. I also realised I can access the boundary conditions dn/ds in the later two parts despite not knowing the exact flux at that location. I only need to know dn/ds and the solver actually solves this for me so I can get the BC in all regions. <br>   
+
+However, the final result is different from the the one above. Values of the number density is slightly lower. 
+![Screen Shot 2022-04-12 at 3 23 11 AM](https://user-images.githubusercontent.com/99752242/162814327-79616a04-7401-4353-a134-1814e98aee90.png) <br>
+
+When I do superposition, the result is completely different from above. This is much more like I expected but there is this discontinuity around 1.75 and 2.25 pc. I am still looking at why this happens. <br>
+![Screen Shot 2022-04-12 at 3 25 20 AM](https://user-images.githubusercontent.com/99752242/162814650-e8ea1f70-2b45-473e-86c2-9c1892057529.png) <br>
+
+The bigger problem is which solution to trust. I have looked at the data points of each result, the second method is just slightly off from the first more and more as s increases. This small difference I believe is what made the big difference in the final result after superposition. <br>
+![Screen Shot 2022-04-12 at 3 25 01 AM](https://user-images.githubusercontent.com/99752242/162814593-d699b77d-575a-493a-be0e-d6acf8f037fe.png)
+
 ### 7 April 2022
 
 #### 1. Updates
