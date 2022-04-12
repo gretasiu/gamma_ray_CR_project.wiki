@@ -19,6 +19,12 @@ However, when I add the two solution together, it is not what I have expected...
 
 The only way I can think of to interpret this result is that CRs diffuse very fast to the other edge of the cloud so there isn't so much accumulation inside the cloud and the two sides of the cloud holds the most number of CRs. <br>
 
+The ODE is also solved for cloud ID 5 with p = 1.5, R_flat = 0.02 pc and n_c = 7e4 cm^-3. The result is shown below. There is a sharper change in number density around the core and the number density is higher in general which I think is reasonable as the B field of ID 5 is generally stronger than that of ID 1 due to the larger core density (ie. n_c = 7e4 cm^-3 vs 0.4e4 cm^-3), despite the rate of decrease of density is lower (p = 1.5 vs 2.1). 
+
+However, on the other hand, since the rate of decrease of density is lower in ID 5 (p = 1.5 vs 2.1). I also wonder if the result should change less sharply instead of the more sharply seen on the plot. 
+
+![Screen Shot 2022-04-12 at 2 52 34 PM](https://user-images.githubusercontent.com/99752242/162898624-982720ef-a7f0-49ae-9666-aaa4956e9c68.png)
+
 2. Breaking the ODE into 3 parts, solve them separately and combine them <br>
 This was what I had done last time but this time I have imposed maximum step size to the solver so the result is better. I also realised I can access the boundary conditions dn/ds in the later two parts despite not knowing the exact flux at that location. I only need to know dn/ds and the solver actually solves this for me so I can get the BC in all regions. <br>   
 
