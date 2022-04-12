@@ -15,6 +15,8 @@ The superposition of the diffusion from the left and the right is shown here. <b
 
 However, when I add the two solution together, it is not what I have expected... Indeed the curve is now smooth and there is a bump in the core where B field is the strongest. BUT the edges have higher number density than the centre and the number density in the constant B field region changes fast and it decreases. I expected the number density in the constant B field region to be constant as the B field is constant and definitely not decreasing. I also expected the number density in the core will be the global maximum, not a local maximum. <br>
 
+![Screen Shot 2022-04-12 at 12 21 30 PM](https://user-images.githubusercontent.com/99752242/162879906-e07faf3d-e6ad-4017-88b7-40aa34d2b681.png) <br>
+
 The only way I can think of to interpret this result is that CRs diffuse very fast to the other edge of the cloud so there isn't so much accumulation inside the cloud and the two sides of the cloud holds the most number of CRs. <br>
 
 2. Breaking the ODE into 3 parts, solve them separately and combine them <br>
