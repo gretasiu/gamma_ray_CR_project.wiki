@@ -10,7 +10,7 @@ Scaling used is
 
 Magnetic field profile used is the one without cut-off. <br>
 Magnetic field strength at the edge of the cloud can get as low as ~2 uG, lower than the ISM value of ~5 uG. <br>
-Magnetic field profile with and without cut-off produces the same gamma-ray spectrum but different differential number density of CR.
+Magnetic field profile with and without cut-off produces the same gamma-ray spectrum but different differential number density of CR.<br>
 ![Screen Shot 2022-06-21 at 2 22 44 PM](https://user-images.githubusercontent.com/99752242/174730288-8f49bb64-8277-49e3-85a1-a6e8620ccdd7.png)<br>
 ![Screen Shot 2022-06-21 at 2 28 34 PM](https://user-images.githubusercontent.com/99752242/174731227-4c1f078f-1b80-4e81-be55-cd954bb167a2.png)
 
