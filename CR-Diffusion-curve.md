@@ -1,3 +1,20 @@
+### 21 June 2022
+
+#### 1. Updates
+Added Magnetic mirroring/focusing to 1GeV CR propagating through filament ID 4. Left in the figure is without magnetic scaling and the right on is with scaling. <br>
+Scaling used is 
+![Screen Shot 2022-06-21 at 2 19 59 PM](https://user-images.githubusercontent.com/99752242/174729847-77160c2f-e398-475b-bc11-aa39ae85149a.png), where 
+![Screen Shot 2022-06-21 at 2 20 27 PM](https://user-images.githubusercontent.com/99752242/174729910-a9a38d65-a2d9-42db-b386-1c3a05d2867b.png)
+
+![Screen Shot 2022-06-21 at 2 16 28 PM](https://user-images.githubusercontent.com/99752242/174729349-a157c678-036c-4029-94e2-a0960f889f9d.png) <br>
+
+Magnetic field profile used is the one without cut-off. <br>
+Magnetic field strength at the edge of the cloud can get as low as ~2 uG, lower than the ISM value of ~5 uG. <br>
+Magnetic field profile with and without cut-off produces the same gamma-ray spectrum but different differential number density of CR.
+![Screen Shot 2022-06-21 at 2 22 44 PM](https://user-images.githubusercontent.com/99752242/174730288-8f49bb64-8277-49e3-85a1-a6e8620ccdd7.png)<br>
+![Screen Shot 2022-06-21 at 2 28 34 PM](https://user-images.githubusercontent.com/99752242/174731227-4c1f078f-1b80-4e81-be55-cd954bb167a2.png)
+
+
 ### 12 April 2022
 
 #### 1. Updates
